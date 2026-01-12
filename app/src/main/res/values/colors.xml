@@ -1,0 +1,9 @@
+<resources>
+    <color name="yellowPrimary">#FFC107</color>
+    <color name="yellowDark">#FFA000</color>
+    <color name="textDark">#212121</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="green">#2E7D32</color>
+    <color name="red">#C62828</color>
+</resources>

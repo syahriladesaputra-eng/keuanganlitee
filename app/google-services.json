@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1095331309058",
+    "firebase_url": "https://keuanganlite-8b46e-default-rtdb.firebaseio.com",
+    "project_id": "keuanganlite-8b46e",
+    "storage_bucket": "keuanganlite-8b46e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095331309058:android:1cd8efea975ff115e8691b",
+        "android_client_info": {
+          "package_name": "com.example.keuanganlite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1095331309058-6tvhb9qhmtn4ve8ivif63olbpu8f4d2j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.keuanganlite",
+            "certificate_hash": "b9d4a6722e346af859e114580bc55e15822f40f3"
+          }
+        },
+        {
+          "client_id": "1095331309058-74ng7048gliboiit50fk99dd2m63j4t8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA-1mnxO05Bs2GYw4QdzT61YnPzCptJyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1095331309058-74ng7048gliboiit50fk99dd2m63j4t8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

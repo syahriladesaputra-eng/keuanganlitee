@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Manajer Uang – Expense Tracker LITE</string>
+    <string name="daftar_akun">Daftar Akun</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="konfirmasi_password">Konfirmasi Password</string>
+    <string name="daftar">DAFTAR</string>
+    <string name="keuangan_lite">Keuangan Lite</string>
+    <string name="dashboard_keuangan_lite">Dashboard Keuangan Lite</string>
+    <string name="mail">Email</string>
+    <string name="saldo_rp_0">Saldo: Rp 0</string>
+    <string name="tambah_transaksi">Tambah Transaksi</string>
+    <string name="logout">Logout</string>
+    <string name="tambah_transaksii">Tambah Transaksi</string>
+    <string name="judul_transaksi">Judul Transaksi</string>
+    <string name="jumlah_rp">Jumlah (Rp)</string>
+    <string name="pemasukan">Pemasukan</string>
+    <string name="pengeluaran">Pengeluaran</string>
+    <string name="simpan_transaksi">SIMPAN TRANSAKSI</string>
+    <string name="Email">Email</string>
+    <string name="judul">Judul</string>
+    <string name="manajeruang">Manajer Uang</string>
+</resources>
